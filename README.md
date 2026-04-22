@@ -4,7 +4,7 @@
 <h3 align="center">B.Tech Student | Aspiring Data Scientist & Software Developer | AI-ML Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI/ML+Explorer;Data+Science+Enthusiast;Always+Learning+New+Things!&center=true&width=500&height=50&color=FFFF00&size=24">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI/ML+Explorer;Data+Science+Enthusiast;Always+Learning+New+Things!&center=true&width=500&height=50&color=800000&size=24">
 </p>
 
 ---
@@ -49,7 +49,7 @@
 ---
 
 ### 📊 GitHub Stats
-![Rohan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vaibhav6536&show_icons=true&theme=tokyonight)
+![Vaibhav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vaibhav6536&show_icons=true&theme=tokyonight)
 
 ## 💻 Most Used Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhav6536&layout=compact&theme=tokyonight)
@@ -60,7 +60,9 @@
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href=www.linkedin.com/in/vaibhav-fuke-a0a665281><img src="https://skillicons.dev/icons?i=linkedin" height="45"></a>
+ <a href="https://www.linkedin.com/in/vaibhav-fuke-a0a665281">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="45">
+</a>
   <a href="mailto:vaibhavfuke8272gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"></a>
   <a href="https://github.com/Vaibhav6536"><img src="https://skillicons.dev/icons?i=github" height="45"></a>
 </p>
